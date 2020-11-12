@@ -1,0 +1,54 @@
+Welcome to the Gym-management-system-java wiki!
+
+In our project, the administrator can log into the system and make all changes  to  trainers  and  customers.
+-Functionality performed by the admin.
+1-Intro to Gym management system
+
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_6476.jpg)
+
+When full the JProgressBar  admin click on login to Log in to the system or click on cancl to exit the system.
+After that the login interface appears
+
+2-login for admin
+
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_6479.jpg)
+
+When the admin enters the name or password is correct, a message (successful login) will appear, and on the contrary a message will appear that the name or password is incorrect
+And when he clicks on login and did not enter the name or password, an alert message appears
+
+
+3-Upon successful login, the home interface appears
+Home Interface
+
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_6477.jpg)
+
+Bar Menu Contains system components
+
+
+4-members include function Add new members
+
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_648011.jpg)
+
+Admin Manages the  members when add new member then click on insert will add to table  and  When click on Back Return to home interface
+
+
+5-Search for a customer interface
+
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/img22.png)
+
+To update or delete a member, the administrator can search for the member’s ID and then display its data for an action that the admin chooses
+
+
+6-delete and update data members interface
+
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_6481.jpg)
+
+7-In classes interface The admin can also Manage the classes 
+ -include three functions
+  Add the member to the class
+  Delete member from class
+  Update member  data for the class
+
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_6483.jpg)
+
+
