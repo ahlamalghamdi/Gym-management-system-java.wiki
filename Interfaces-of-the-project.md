@@ -6,7 +6,7 @@
 
 ![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/2.GIF)
 
-3-The payment interface enables the user to know the amount of the payment by entering his id and enter the Search button.
+3-The payment interface enables the user to know the amount of the payment by writing his id then enter the Search button
 
 ![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/4.GIF)
 
