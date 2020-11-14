@@ -6,7 +6,8 @@ In our project, the administrator can log into the system and make all changes  
 
 ![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_6476.jpg)
 
-When full the JProgressBar  admin click on login to Log in to the system or click on cancl to exit the system.
+When full the timer we use (JProgressBar ) admin click on login to Log in to the system or click on cancl to exit the system.
+The yellow rectangle we drew using method DraRect .
 After that the login interface appears
 
 2-login for admin
