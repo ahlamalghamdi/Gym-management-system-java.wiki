@@ -18,28 +18,28 @@ And when he clicks on login and did not enter the name or password, an alert mes
 
 
 3-Upon successful login, the home interface appears
-Home Interface
 
 ![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_6477.jpg)
 
-Bar Menu Contains system components
+Bar Menu Contains system components and Three button for members and employees and for Classes, when manager click on it, the data stored in the database appears
 
 
 4-members include function Add new members
 
 ![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_648011.jpg)
 
-Admin Manages the  members when add new member then click on insert will add to table  and  When click on Back Return to home interface
+Admin Manages the  members when add new member then click on insert will add to table and store in database and  When click on Back Return to home interface
 
 
 5-Search for a customer interface
 
 ![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/img22.png)
 
-To update or delete a member, the administrator can search for the member’s ID and then display its data for an action that the admin chooses
 
 
 6-delete and update data members interface
+To update or delete a member, the administrator can search for the member’s ID and then display its data for an action that the admin chooses
+
 
 ![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_6481.jpg)
 
