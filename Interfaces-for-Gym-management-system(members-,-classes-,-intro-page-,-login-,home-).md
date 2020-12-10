@@ -20,7 +20,8 @@ And when he clicks on login and did not enter the name or password, an alert mes
 3-Upon successful login, the home interface appears
 ![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/%D8%B5%D9%88%D8%B1%D8%A91.png)
 Bar Menu Contains system components and tow button for admin account and logout and time & date
-
+when click on my account enter your name then show will appear data can modify yor data
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/%D8%B5%D9%88%D8%B1%D8%A910.png)
 4-members include function Add new members
 ![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/%D8%B5%D9%88%D8%B1%D8%A97.png)
 The administrator manages the members To add a new member, click on Insert, then write the data, then click Save, and it will be added to the table and stored in the database, and when you click Return to the main interface
