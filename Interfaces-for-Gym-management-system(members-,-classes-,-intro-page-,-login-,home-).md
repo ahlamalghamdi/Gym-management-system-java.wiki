@@ -4,24 +4,21 @@ In our project, the administrator can log into the system and make all changes  
 -Functionality performed by the admin.
 1-Intro to Gym management system
 
-![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_6476.jpg)
-
-When full the timer we use (JProgressBar ) admin click on login to Log in to the system or click on cancl to exit the system.
-The yellow rectangle we drew using method DraRect .
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/%D8%B5%D9%88%D8%B1%D8%A92.png)
+When full the timer we use (JProgressBar ) will appear 2 button can the admin click on login to Log in to the system or click on create new account to register in the database.
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/%D8%B5%D9%88%D8%B1%D8%A92.png)
 After that the login interface appears
-
 2-login for admin
 
-![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_6479.jpg)
+When the admin enters the name or password is correct, a message (successful login) will appear,
+ and on the contrary a message will appear that the name or password is incorrect
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/%D8%B5%D9%88%D8%B1%D8%A95.png)
 
-When the admin enters the name or password is correct, a message (successful login) will appear, and on the contrary a message will appear that the name or password is incorrect
 And when he clicks on login and did not enter the name or password, an alert message appears
 ![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/%D8%B5%D9%88%D8%B1%D8%A96.png)
 
 3-Upon successful login, the home interface appears
-
-![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/IMG_6477.jpg)
-
+![](https://github.com/ahlamalghamdi/Gym-management-system-java/blob/main/%D8%B5%D9%88%D8%B1%D8%A91.png)
 Bar Menu Contains system components and Three button for members and employees and for Classes, when manager click on it, the data stored in the database appears
 
 
